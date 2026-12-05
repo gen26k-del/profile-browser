@@ -1,1 +1,1 @@
-{"versionCode": 6, "versionName": "1.5.0", "apkUrl": "https://github.com/gen26k-del/profile-browser/releases/download/v1.5.0/ProfileBrowser-v1.5.0.apk", "notes": "Full-bleed logo with no white edges, real brand logos on the start page, and home-screen shortcuts for sites (long-press a tile)."}
+{"versionCode": 7, "versionName": "1.5.1", "apkUrl": "https://github.com/gen26k-del/profile-browser/releases/download/v1.5.1/ProfileBrowser-v1.5.1.apk", "notes": "Update checks now run every time the app opens, so new versions are offered right away."}
