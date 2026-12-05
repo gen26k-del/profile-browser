@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "1.6.2", "apkUrl": "https://github.com/gen26k-del/profile-browser/releases/download/v1.6.2/ProfileBrowser-v1.6.2.apk", "notes": "Full-screen browsing: both bars are gone, replaced by a floating profile button that opens them when you need them."}
+{"versionCode": 11, "versionName": "1.6.3", "apkUrl": "https://github.com/gen26k-del/profile-browser/releases/download/v1.6.3/ProfileBrowser-v1.6.3.apk", "notes": "The floating button now fades away after a few seconds and comes back when you touch the page — it feels like an app, not a browser."}
